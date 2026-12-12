@@ -1,3 +1,5 @@
+> Imported copy of [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) by NousResearch, kept for reference.
+
 <p align="center">
   <img src="assets/banner.png" alt="Hermes Agent" width="100%">
 </p>
